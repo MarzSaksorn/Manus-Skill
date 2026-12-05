@@ -1,0 +1,225 @@
+{
+  "name": "manus-skills",
+  "description": "A community collection of Manus skills for software development, design, security, and creative work.",
+  "owner": {
+    "name": "MarzSaksorn",
+    "url": "https://github.com/MarzSaksorn"
+  },
+  "plugins": [
+    {
+      "name": "typescript-best-practices",
+      "source": "./TypeScript best practices",
+      "description": "TypeScript best practices. Use when reading or editing any .ts or .tsx file."
+    },
+    {
+      "name": "ai-seo",
+      "source": "./ai-seo",
+      "description": "When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited, or whether llms.txt or a page format is worth it: AEO, GEO, AI visibility, agent-readable sites. For technical and on-page SEO, see seo-audit. For structured data, see schema."
+    },
+    {
+      "name": "ai-storyboard-generator",
+      "source": "./ai-storyboard-generator",
+      "description": "Turn a script, scene, or ad brief into a structured AI storyboard plan with a practical shot list and one to four storyboard key-frame images. Plan shot types, camera angles and movement, action, timing, dialogue, and sound for short films, ads, animation, social video, motion comics, and creative pitches."
+    },
+    {
+      "name": "antialgorithm",
+      "source": "./antialgorithm-main",
+      "description": "Stops the safe, average, comfortable pick that AI reaches for first. Use when a creative choice is left open to the agent: ideas, names, story, game mechanics, visual style, color, poster or page layout, app or web interface design, composition, slogans, titles, taglines, creative copy. Not for code identifiers, bug fixes, choices the user already made, or texts whose form the user's standing rules already set, such as a README, a store page, a commit message, release notes or license text. Also use when the user says \"too generic\", \"boring\", \"typical AI\", \"too safe\", \"cliche\", \"average\", \"seen it before\"."
+    },
+    {
+      "name": "api-designer",
+      "source": "./api-designer",
+      "description": "Use when designing REST or GraphQL APIs, creating OpenAPI specifications, or planning API architecture. Invoke for resource modeling, versioning strategies, pagination patterns, error handling standards."
+    },
+    {
+      "name": "backend-developer",
+      "source": "./backend-developer",
+      "description": "Use this agent when building server-side APIs, microservices, and backend systems that require robust architecture, scalability planning, and production-ready implementation."
+    },
+    {
+      "name": "careflow-dashboard",
+      "source": "./careflow-dashboard",
+      "description": "Build, extend, or audit tablet-first clinical KPI dashboards in the Careflow visual system using HeroUI v3, Tailwind CSS v4, React, and @gsap/react. Use for Careflow dashboard screens, clinical operations KPI surfaces, patient-flow views, capacity monitoring, or requests to recreate or extend this dashboard’s calm high-trust UI and motion language."
+    },
+    {
+      "name": "cinematic-script-writer",
+      "source": "./cinematic-script-writer-master",
+      "description": "Create professional cinematic scripts for AI video generation with character consistency and cinematography knowledge. Use when the user wants to write a cinematic script, create story contexts with characters, generate image prompts for AI video tools (Midjourney, Sora, Veo), or needs cinematography guidance (camera angles, lighting, color grading). Also use for character consistency sheets, voice profiles, anachronism detection, and saving scripts to Google Drive."
+    },
+    {
+      "name": "coolify-compose-image-migration",
+      "source": "./coolify-compose-image-migration",
+      "description": "Plan and implement migrations from Docker Compose-based builds to registry-backed Docker Image or Dockerfile deployments on Coolify, especially when a Compose resource cannot use a dedicated external build server. Use when restructuring image builds, preserving local Compose, publishing to GHCR or another registry, or configuring separate build and deployment servers."
+    },
+    {
+      "name": "daisyui",
+      "source": "./daisyui",
+      "description": "Official daisyUI component-library skill for Tailwind CSS. When you write HTML or JSX code, you must use it. Even if the user does not request it, use it."
+    },
+    {
+      "name": "daisyui-colors",
+      "source": "./daisyui/colors",
+      "description": "Color rules that you must use with daisyUI 5"
+    },
+    {
+      "name": "daisyui-config",
+      "source": "./daisyui/config",
+      "description": "Configuration options for daisyUI 5"
+    },
+    {
+      "name": "daisyui-install",
+      "source": "./daisyui/install",
+      "description": "Installation instructions for daisyUI 5"
+    },
+    {
+      "name": "daisyui-usage",
+      "source": "./daisyui/usage",
+      "description": "Usage rules that you must use with daisyUI 5"
+    },
+    {
+      "name": "deployed-frontend-migrator",
+      "source": "./deployed-frontend-migrator",
+      "description": "Copy a public deployed frontend into an independent local app, preserve its assets and behavior, and optionally plan or implement migration into an existing backend repository. Use when extracting a Vercel or SPA frontend, creating a standalone local copy, moving it between Git repositories, replacing an old UI while preserving database/storage/YOLO services, or creating a pushed migration branch without rewriting history."
+    },
+    {
+      "name": "docker-app-containerization",
+      "source": "./docker-app-containerization",
+      "description": "Containerize web apps and services with maintainable Dockerfiles and Docker Compose. Use when adding or improving Docker builds, runtime images, app service definitions, environment handling, persistence, health checks, or container validation. Does not configure reverse proxies or TLS termination."
+    },
+    {
+      "name": "flowchart",
+      "source": "./flowchart/skill-flowchart-main",
+      "description": "Create polished interactive flowchart visualizations for complex codebases, workflows, data flows, prompt pipelines, and system/process maps using Cytoscape.js, Chroma.js, and Prism.js. Invoke only when the user explicitly asks for \"flowchart\" by name or asks to build an interactive flowchart visualization."
+    },
+    {
+      "name": "github-branch-delivery",
+      "source": "./github-branch-delivery",
+      "description": "Validate, commit, and push authorized code changes to GitHub. Use when a development workflow expects every completed change pushed to the active branch while keeping merge and deployment approval separate."
+    },
+    {
+      "name": "heroui-migration",
+      "source": "./heroui-migration",
+      "description": "HeroUI v2 to v3 migration guide for agents. Use when migrating HeroUI v2 apps to v3, upgrading components, or accessing migration documentation. Keywords: HeroUI migration, v2 to v3, migration guide, upgrade HeroUI."
+    },
+    {
+      "name": "heroui-native",
+      "source": "./heroui-native",
+      "description": "HeroUI Native component library for React Native (Tailwind v4 via Uniwind). Use when building mobile UIs with HeroUI Native — creating Buttons, Cards, TextFields, Dialogs; installing heroui-native; configuring dark/light themes; or fetching component docs. Keywords: HeroUI Native, heroui-native, React Native UI, Uniwind, mobile components."
+    },
+    {
+      "name": "heroui-react",
+      "source": "./heroui-react",
+      "description": "HeroUI v3 React component library (Tailwind CSS v4 + React Aria). Use when building UIs with HeroUI — creating Buttons, Modals, Forms, Cards; installing @heroui/react; configuring dark/light themes with oklch variables; or fetching component docs. Keywords: HeroUI, Hero UI, heroui, @heroui/react, @heroui/styles."
+    },
+    {
+      "name": "https-reverse-proxy",
+      "source": "./https-reverse-proxy",
+      "description": "Configure or troubleshoot HTTPS reverse proxies for self-hosted web apps, especially Caddy with Docker Compose. Use when adding automatic TLS, HTTP-to-HTTPS redirects, multiple domains on one host, resolving ports 80/443 conflicts, or keeping app containers private behind a shared proxy."
+    },
+    {
+      "name": "motion-ui-performance",
+      "source": "./motion-ui-performance",
+      "description": "Design and implement smooth, accessible web motion. Use when adding GSAP, ScrollTrigger, CSS transitions, Framer Motion, card entrances, parallax, hover/press feedback, list transitions, or when fixing janky animation and layout thrashing."
+    },
+    {
+      "name": "muapi-ui-design",
+      "source": "./muapi-ui-design",
+      "description": "Generate high-fidelity UI/UX mockups for mobile and web apps using Atomic Design principles — creates wireframes and design systems via muapi.ai"
+    },
+    {
+      "name": "performant-ui-motion",
+      "source": "./performant-ui-motion",
+      "description": "Add or repair smooth browser interaction motion. Use when animating menus, selection feedback, cards, headers, scroll effects, hover states, or other UI interactions where 60fps performance and reduced-motion support matter."
+    },
+    {
+      "name": "preserve-mode-ui-maintenance",
+      "source": "./preserve-mode-ui-maintenance",
+      "description": "Preserve-mode maintenance for existing browser UIs. Use when making targeted visual, accessibility, theme, layout, or component-library changes without rewriting the page or changing protected behavior."
+    },
+    {
+      "name": "project-continuity",
+      "source": "./project-continuity",
+      "description": "Map an unfamiliar software repository and create or read portable continuation handoffs. Use when orienting before implementation, transferring work between agents/accounts, reconstructing project history, documenting current Git state, or preparing a handoff archive."
+    },
+    {
+      "name": "project-handoff",
+      "source": "./project-handoff",
+      "description": "Create portable developer handoffs from a project's repository, task history, and current state. Use when someone asks to export project context, summarize work for another agent/account, prepare a continuation brief, or package development history and next steps."
+    },
+    {
+      "name": "project-handoff-reader",
+      "source": "./project-handoff-reader",
+      "description": "Interpret portable project handoffs and continuation briefs accurately. Use when receiving a TASK-HANDOFF.md, project export, agent continuation note, or development-history summary and asked to understand, review, or continue its work."
+    },
+    {
+      "name": "project-structure-mapper",
+      "source": "./project-structure-mapper",
+      "description": "Map an existing software repository so future work can proceed with architectural context. Use when a user asks to understand, orient yourself in, document, or create a structural map of a project or codebase, especially before UI, frontend, or feature work."
+    },
+    {
+      "name": "react-language-switch",
+      "source": "./react-language-switch",
+      "description": "Add or improve bilingual and multilingual language switching in existing React web apps. Use when implementing translated UI, a language selector, persisted locale preferences, or document-language and accessibility updates."
+    },
+    {
+      "name": "responsive-layout-builder",
+      "source": "./responsive-layout-builder",
+      "description": "Build responsive layouts with CSS Grid, Flexbox, and container queries. Use when creating responsive designs, fixing layout issues, or building mobile-first layouts."
+    },
+    {
+      "name": "safe-git-delivery",
+      "source": "./safe-git-delivery",
+      "description": "Safely commit and push authorized software changes to Git. Use when a coding task requires branch creation, commit attribution, remote push, status verification, or a clear separation between pushing code and merging or deploying it."
+    },
+    {
+      "name": "security-audit",
+      "source": "./security-audit",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts."
+    },
+    {
+      "name": "skill-creator",
+      "source": "./skill-creator",
+      "description": "Guide for creating or updating skills that extend Manus via specialized knowledge, workflows, or tool integrations. For any modification or improvement request, MUST first read this skill and follow its update workflow instead of editing files directly."
+    },
+    {
+      "name": "supabase",
+      "source": "./supabase",
+      "description": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in Next.js, React, SvelteKit, Astro, Remix; auth issues (login, logout, sessions, JWT, cookies, getSession, getUser, getClaims, RLS); Supabase CLI or MCP server; schema changes, migrations, declarative schemas, security audits, Postgres extensions (pg_graphql, pg_cron, pg_vector); debugging and troubleshooting errors or unexpected behavior on Supabase projects (HTTP errors, Postgres errors, RLS surprises, permission denied, schema cache issues, timeouts, Edge Function crashes, Realtime drops, Storage failures) and reading or querying logs (Logs Explorer, ClickHouse)."
+    },
+    {
+      "name": "supabase-postgres-best-practices",
+      "source": "./supabase-postgres-best-practices",
+      "description": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including choosing column types), schema design, migrations and declarative schema files, RLS policies and the tests that verify them, indexes, triggers, database functions, queues and scheduled jobs (pg_cron, pgmq), vector/semantic search (pgvector), and restoring dumps (pg_restore) or importing data. Also load it when diagnosing slow queries, high CPU, timeouts, EXPLAIN plans, connection exhaustion, locking, bloat, or rows visible to the wrong user or tenant. This is not just a performance guide — schema, migration, security, and SQL authoring tasks need these rules too, even for a one-column change or a single query."
+    },
+    {
+      "name": "ui-preserve-migration",
+      "source": "./ui-preserve-migration",
+      "description": "Preserve-mode integration and refinement of existing web UIs. Use when adding Tailwind, daisyUI, HeroUI, another component library, a theme switch, or a visual enhancement to an established page while keeping protected layout, behavior, typography, and accessibility stable."
+    },
+    {
+      "name": "unslop",
+      "source": "./unslop",
+      "description": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available. Use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking AI-generated, or when a UI shows the usual tells like purple gradients, glows, gradient text, emoji labels, \"New ✨\" badges, glossy blobs, uppercase tracked labels, pulsing elements or uneven spacing. Works on React, Tailwind, HTML and CSS, for dashboards, apps and landing pages."
+    },
+    {
+      "name": "uti120m-thermal-companion",
+      "source": "./uti120m-thermal-companion",
+      "description": "Build or extend an Android companion app for the UNI-T UTi120M USB thermal camera. Use when connecting the camera to phones or tablets, implementing the USB bridge, rendering local thermal previews, adding calibrated capture, or handing thermal records to a web app."
+    },
+    {
+      "name": "web-design-engineer",
+      "source": "./web-design-engineer",
+      "description": "Build or redesign polished browser-rendered visual artifacts with HTML/CSS/JavaScript/React: pages, dashboards, prototypes, slide decks, animations, UI mockups, and data visualizations. Use for visual front-end creation, design-system exploration, design critique, or explicit browser acceptance / QA of a web artifact. Not for back-end, CLI, non-visual coding, source-to-longform article conversion, or narration-driven click-through video presentations."
+    },
+    {
+      "name": "web-perf",
+      "source": "./web-perf",
+      "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores."
+    },
+    {
+      "name": "writing-skills",
+      "source": "./writing-skills",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment"
+    }
+  ]
+}

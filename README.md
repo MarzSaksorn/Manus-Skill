@@ -32,6 +32,9 @@ A collection of Manus skills for software development, interface design, project
 - [Preserve-mode UI maintenance](preserve-mode-ui-maintenance/SKILL.md) — Helps make focused changes to existing browser interfaces while preserving routes, information architecture, behavior, accessibility, and responsive behavior. Recommends inspecting tests and project conventions first, then adding targeted regression checks.
 - [Web performance](web-perf/SKILL.md) — Audits and improves website performance with cold-load traces, Core Web Vitals, network analysis, accessibility snapshots, and source review. Prioritizes fixes by evidence and reports clearly when measurement tools are unavailable.
 - [AI SEO](ai-seo/SKILL.md) — Helps improve visibility and extractability of content in AI-generated answers and search experiences. Audits content quality, authority, crawler access, machine-readable information, third-party presence, and monitoring while discouraging AI-bait and unsupported claims.
+- [AI storyboard generator](ai-storyboard-generator/SKILL.md) — Turns scripts, scenes, and ad briefs into a practical storyboard plan with shot types, camera direction, action, timing, dialogue, sound, and one to four key-frame images.
+- [Antialgorithm](antialgorithm-main/SKILL.md) — Pushes creative work beyond the first generic or predictable idea. Use it for open-ended choices such as names, stories, game ideas, visual style, layouts, slogans, and creative copy.
+- [Cinematic script writer](cinematic-script-writer-master/SKILL.md) — Creates cinematic scripts and AI-video prompts with guidance on camera work, lighting, color, character and voice consistency, historical accuracy, and saving work to Google Drive.
 - [Interactive flowchart](flowchart/skill-flowchart-main/SKILL.md) — Creates polished interactive HTML flowcharts for codebases, workflows, data flows, prompt pipelines, and system maps. Focuses on evidence-based mapping, readable overviews with drilldowns, and representing each model invocation clearly.
 - [React language switch](react-language-switch/SKILL.md) — Adds or improves multilingual support in existing React apps while preserving behavior and visual design. Covers locale selection and persistence, complete UI translation, formatting, document language, accessibility, and verification.
 
@@ -59,3 +62,14 @@ A collection of Manus skills for software development, interface design, project
 
 - [Skill creator](skill-creator/SKILL.md) — Guides creating, updating, validating, packaging, and iterating on Manus skills. Covers an ordered workflow, concise and appropriately scoped instructions, initialization and validation scripts, and environment-specific packaging.
 - [Writing skills](writing-skills/SKILL.md) — Applies test-driven development to reusable skill documentation: test behavior without the skill, add the minimum guidance needed, then retest and refine. Also covers clear descriptions, matching guidance to failure types, and verification before deployment.
+
+## Claude Code marketplace
+
+The [marketplace manifest](.claude-plugin/marketplace.json) lists 43 skills as installable Claude Code plugins. Add this repository as a marketplace, then install a skill by its manifest name:
+
+```bash
+claude plugin marketplace add MarzSaksorn/Manus-Skill
+claude plugin install ai-storyboard-generator@manus-skills
+```
+
+For the available install names and descriptions, see `.claude-plugin/marketplace.json`.
